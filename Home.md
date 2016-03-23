@@ -10,7 +10,7 @@
    * http://stackoverflow.com/questions/30691385/internal-work-of-spark
    * https://spark-summit.org/2014/wp-content/uploads/2014/07/A-Deeper-Understanding-of-Spark-Internals-Aaron-Davidson.pdf
    * https://github.com/JerryLead/SparkInternals/blob/master/readme.md
- * Spark & Time series processing: 
+* Spark & Time series processing: 
    * http://blog.cloudera.com/blog/2015/12/spark-ts-a-new-library-for-analyzing-time-series-data-with-apache-spark/
    * https://github.com/sryza/spark-timeseries/blob/master/src/main/scala/com/cloudera/sparkts/TimeSeriesRDD.scala
    * http://sryza.github.io/spark-timeseries/0.3.0/scaladocs/index.html#com.cloudera.sparkts.TimeSeriesRDD
